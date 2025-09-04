@@ -16,11 +16,7 @@ A atividade é uma aplicação em **ReactJS** que permite pesquisar filmes usand
 
 ## Instalação
 
-1. Clone o repositório:
-
-   ```bash
-   git clone https://github.com/froener/Entrega-05.git
-   ```
+1. Baixe ou clone o repositório
 
 2. Entre na pasta do projeto:
 
